@@ -2,7 +2,7 @@
 Multi-Tier Kubernetes Application
 Repository URL
 
-https://github.com/lakshaygoyat/multi-tier-k8s
+https://github.com/lakshaygoyat/k8s-microservice-assignment
 
 Docker Hub Image
 
